@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+<style>
+    body {
+        background: linear-gradient(135deg, #ffb6d9, #ffe1f0);
+        height: 100vh;
+        margin: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+    }
+
+    h1 {
+        position: absolute;
+        top: 40%;
+        width: 100%;
+        text-align: center;
+        font-size: 50px;
+        color: #fff;
+        text-shadow: 0 0 20px #ff8acb;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        0% { text-shadow: 0 0 10px #ff8acb; }
+        100% { text-shadow: 0 0 30px #ff3fa2; }
+    }
+
+    .balloon {
+        position: absolute;
+        width: 60px;
+        height: 80px;
+        background: #ff75c4;
+        border-radius: 50% 50% 45% 45%;
+        animation: floatUp 6s linear infinite;
+        opacity: 0.9;
+    }
+
+    .balloon::after {
+        content: "";
+        position: absolute;
+        bottom: -20px;
+        left: 50%;
+        width: 2px;
+        height: 30px;
+        background: #ff6aaa;
+    }
+
+    @keyframes floatUp {
+        0% {
+            transform: translateY(100vh) scale(1);
+        }
+        100% {
+            transform: translateY(-120px) scale(1.1);
+        }
+    }
+
+    /* Variasi warna balon */
+    .b2 { background: #ffc1e3; width: 55px; height: 75px; animation-duration: 7s; }
+    .b3 { background: #ff8bd1; width: 65px; height: 90px; animation-duration: 5s; }
+    .b4 { background: #fda8da; width: 50px; height: 70px; animation-duration: 8s; }
+</style>
+</head>
+<body>
+
+<h1>🎀 Happy Birthday! 🎀</h1>
+
+<!-- Balon -->
+<div class="balloon" style="left: 10%; animation-delay: 0s;"></div>
+<div class="balloon b2" style="left: 30%; animation-delay: 2s;"></div>
+<div class="balloon b3" style="left: 50%; animation-delay: 1s;"></div>
+<div class="balloon b4" style="left: 70%; animation-delay: 3s;"></div>
+<div class="balloon b2" style="left: 90%; animation-delay: 4s;"></div>
+
+</body>
+</html>
